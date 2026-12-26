@@ -1,0 +1,65 @@
+/* src/styles/ServiceDetail.css */
+.service-detail-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; 
+    padding: 2rem;
+  } 
+  .service-text {
+    width: 50%; 
+  }
+  .seo-text {
+    font-size: 16px; 
+    color: #717171; 
+    margin-bottom: 0.5rem; 
+  }
+  .service-title {
+    font-size: 48px; 
+    color: #000000; 
+    line-height: 1.2; 
+  } 
+  .service-detail {
+    width: 551px; 
+    height: 60px; 
+    font-family: 'Aeonik TRIAL', sans-serif; 
+    font-size: 48px; 
+    font-weight: 400; 
+    line-height: 52.8px;
+    color: #000000; 
+  }
+  .service-info {
+    font-size: 16px; 
+    line-height: 1.5; 
+   width: 573px;
+   height: 105px;
+   font-family:   ' Aeonik', sans-serif;
+   size:18px;
+   Line-height:20.84px;
+color: #717171;
+  }
+  
+  .service-analysis {
+    font-size: 64px; 
+    font-weight: 400; 
+    color: #2F6D5E;
+    width: 221px;
+   height: 70px;
+   Line-height:70.4px; 
+    margin: 1rem 0; 
+  }
+  .service-analysis-description {
+    font-size: 16px; 
+    line-height: 1.5;
+    color: #2F6D5E;
+  }
+  .service-image img {
+    background-color: red;
+    margin-bottom: 10px;
+    max-width: 600px; 
+    border-radius: 20px;
+    height:700px;
+    background-color: rgb(245, 245, 241);
+  }
+  
+  
+  

@@ -1,0 +1,28 @@
+/* src/styles/ServiceHighlight.css */
+
+.highlight-container {
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  .highlight-title {
+    color: gray;
+    font-size: 24px; 
+    font-weight: 500; 
+  }
+  
+  .highlight-description {
+    font-size: 2rem;
+    color: black;
+    font-size: 32px; 
+    font-weight: 500; 
+  
+  }
+  
+  .highlighted-service {
+    color: #007bff; 
+  }
+  .line-break {
+    display: block; 
+  }
+  

@@ -1,0 +1,59 @@
+.background-container1 {
+  margin-top: 100px;
+  width: 125%;
+  height: 100vh;
+  background-color: #f5f8fc; 
+  position: relative;
+  transform: translateX(-20%) rotate(6deg); /* Slight angle */
+}
+.background-container{
+  position: relative;
+}
+.rectangle {
+  position: absolute; 
+  opacity: 0.8;
+  border-radius: 5px; 
+}
+.rectangle-one {
+  width: 250px;
+  height: 250px;
+  top: 20px;
+  left: 50px;
+  background-color:white; 
+  transform: none; 
+}
+.rectangle-two {
+  width: 250px;
+  height: 250px;
+  top: 20px;
+  left: 690px;
+  background-color:white; 
+
+}
+.rectangle-three {
+  width: 250px;
+  height: 250px;
+  top: 20px;
+  left: 390px;
+  background-color:white; 
+  transform: none; 
+}
+.rectangle-four {
+  width: 250px;
+  height: 250px;
+  top: 20px;
+  left: 1050px;
+  background-color:white; 
+
+}
+.rectangle-five {
+  width: 250px;
+  height: 250px;
+  top: 0px;
+  left: 1340px;
+  background-color:white; 
+
+}
+
+
+
